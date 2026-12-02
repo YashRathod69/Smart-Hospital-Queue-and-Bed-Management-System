@@ -6,7 +6,7 @@ session_start();
 $servername = "localhost"; // Change if necessary
 $username = "root";        // Replace with your MySQL username
 $password = "";            // Replace with your MySQL password
-$dbname = "shivam";        // Your database name
+$dbname = "yash";        // Your database name
 
 // Create connection
 $conn = new mysqli($servername, $username, $password, $dbname);

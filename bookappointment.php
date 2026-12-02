@@ -5,7 +5,7 @@
 $servername = "localhost";
 $username = "root";  // Default username for XAMPP/WAMP
 $password = "";  // Default password is empty for XAMPP/WAMP
-$dbname = "shivam";  // Your database name
+$dbname = "yash";  // Your database name
 
 // Create connection
 $conn = new mysqli($servername, $username, $password, $dbname);

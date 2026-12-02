@@ -12,7 +12,7 @@ if (!$isLoggedIn) {
 $servername = "localhost";
 $username = "root";
 $password = "";
-$dbname = "shivam";
+$dbname = "yash";
 
 // Create a new connection to the database
 $conn = new mysqli($servername, $username, $password, $dbname);
